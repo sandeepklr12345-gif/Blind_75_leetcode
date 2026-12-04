@@ -1,6 +1,6 @@
 # Blind 75 LeetCode Solutions
 
-My accepted Python submissions for the Blind 75 interview practice list. **33 of 75 problems** are collected in the [Blind_75 folder](./Blind_75/).
+My accepted Python submissions for the Blind 75 interview practice list. **38 of 75 problems** are collected in the [Blind_75 folder](./Blind_75/).
 
 Each entry links to the original LeetCode problem and my submitted code. To practice, open a problem and try it first. To review, open the Python file next to it. The files use LeetCode’s submission format, including its provided node definitions for linked lists and trees.
 
@@ -52,7 +52,9 @@ Each entry links to the original LeetCode problem and my submitted code. To prac
 
 | # | LeetCode problem | My submission |
 | ---: | --- | --- |
+| 19 | [Remove Nth Node From End of List](https://leetcode.com/problems/remove-nth-node-from-end-of-list/) | [Python](./Blind_75/remove-nth-node-from-end-of-list/solution.py) |
 | 21 | [Merge Two Sorted Lists](https://leetcode.com/problems/merge-two-sorted-lists/) | [Python](./Blind_75/merge-two-sorted-lists/solution.py) |
+| 141 | [Linked List Cycle](https://leetcode.com/problems/linked-list-cycle/) | [Python](./Blind_75/linked-list-cycle/solution.py) |
 | 23 | [Merge k Sorted Lists](https://leetcode.com/problems/merge-k-sorted-lists/) | [Python](./Blind_75/merge-k-sorted-lists/solution.py) |
 
 ### Trees and graphs
@@ -60,6 +62,7 @@ Each entry links to the original LeetCode problem and my submitted code. To prac
 | # | LeetCode problem | My submission |
 | ---: | --- | --- |
 | 104 | [Maximum Depth of Binary Tree](https://leetcode.com/problems/maximum-depth-of-binary-tree/) | [Python](./Blind_75/maximum-depth-of-binary-tree/solution.py) |
+| 133 | [Clone Graph](https://leetcode.com/problems/clone-graph/) | [Python](./Blind_75/clone-graph/solution.py) |
 | 200 | [Number of Islands](https://leetcode.com/problems/number-of-islands/) | [Python](./Blind_75/number-of-islands/solution.py) |
 
 ### Dynamic programming
@@ -69,9 +72,11 @@ Each entry links to the original LeetCode problem and my submitted code. To prac
 | 5 | [Longest Palindromic Substring](https://leetcode.com/problems/longest-palindromic-substring/) | [Python](./Blind_75/longest-palindromic-substring/solution.py) |
 | 53 | [Maximum Subarray](https://leetcode.com/problems/maximum-subarray/) | [Python](./Blind_75/maximum-subarray/solution.py) |
 | 70 | [Climbing Stairs](https://leetcode.com/problems/climbing-stairs/) | [Python](./Blind_75/climbing-stairs/solution.py) |
+| 139 | [Word Break](https://leetcode.com/problems/word-break/) | [Python](./Blind_75/word-break/solution.py) |
 | 152 | [Maximum Product Subarray](https://leetcode.com/problems/maximum-product-subarray/) | [Python](./Blind_75/maximum-product-subarray/solution.py) |
 | 300 | [Longest Increasing Subsequence](https://leetcode.com/problems/longest-increasing-subsequence/) | [Python](./Blind_75/longest-increasing-subsequence/solution.py) |
 | 322 | [Coin Change](https://leetcode.com/problems/coin-change/) | [Python](./Blind_75/coin-change/solution.py) |
+| 647 | [Palindromic Substrings](https://leetcode.com/problems/palindromic-substrings/) | [Python](./Blind_75/palindromic-substrings/solution.py) |
 | 1143 | [Longest Common Subsequence](https://leetcode.com/problems/longest-common-subsequence/) | [Python](./Blind_75/longest-common-subsequence/solution.py) |
 
 ### Greedy algorithms
@@ -103,43 +108,43 @@ Each entry links to the original LeetCode problem and my submitted code. To prac
 ## Two Pointers
 |  |
 | ------- |
-| [0019-remove-nth-node-from-end-of-list](https://github.com/sandeepklr12345-gif/Daily_Leetcode/tree/master/0019-remove-nth-node-from-end-of-list) |
-| [0141-linked-list-cycle](https://github.com/sandeepklr12345-gif/Daily_Leetcode/tree/master/0141-linked-list-cycle) |
-| [0647-palindromic-substrings](https://github.com/sandeepklr12345-gif/Daily_Leetcode/tree/master/0647-palindromic-substrings) |
-| [3884-first-matching-character-from-both-ends](https://github.com/sandeepklr12345-gif/Daily_Leetcode/tree/master/3884-first-matching-character-from-both-ends) |
+| [0019-remove-nth-node-from-end-of-list](./Blind_75/remove-nth-node-from-end-of-list) |
+| [0141-linked-list-cycle](./Blind_75/linked-list-cycle) |
+| [0647-palindromic-substrings](./Blind_75/palindromic-substrings) |
+| [3884-first-matching-character-from-both-ends](./3884-first-matching-character-from-both-ends) |
 ## String
 |  |
 | ------- |
-| [0647-palindromic-substrings](https://github.com/sandeepklr12345-gif/Daily_Leetcode/tree/master/0647-palindromic-substrings) |
-| [3884-first-matching-character-from-both-ends](https://github.com/sandeepklr12345-gif/Daily_Leetcode/tree/master/3884-first-matching-character-from-both-ends) |
+| [0647-palindromic-substrings](./Blind_75/palindromic-substrings) |
+| [3884-first-matching-character-from-both-ends](./3884-first-matching-character-from-both-ends) |
 ## Hash Table
 |  |
 | ------- |
-| [0133-clone-graph](https://github.com/sandeepklr12345-gif/Daily_Leetcode/tree/master/0133-clone-graph) |
-| [0141-linked-list-cycle](https://github.com/sandeepklr12345-gif/Daily_Leetcode/tree/master/0141-linked-list-cycle) |
+| [0133-clone-graph](./Blind_75/clone-graph) |
+| [0141-linked-list-cycle](./Blind_75/linked-list-cycle) |
 ## Depth-First Search
 |  |
 | ------- |
-| [0133-clone-graph](https://github.com/sandeepklr12345-gif/Daily_Leetcode/tree/master/0133-clone-graph) |
+| [0133-clone-graph](./Blind_75/clone-graph) |
 ## Breadth-First Search
 |  |
 | ------- |
-| [0133-clone-graph](https://github.com/sandeepklr12345-gif/Daily_Leetcode/tree/master/0133-clone-graph) |
+| [0133-clone-graph](./Blind_75/clone-graph) |
 ## Graph Theory
 |  |
 | ------- |
-| [0133-clone-graph](https://github.com/sandeepklr12345-gif/Daily_Leetcode/tree/master/0133-clone-graph) |
+| [0133-clone-graph](./Blind_75/clone-graph) |
 ## Dynamic Programming
 |  |
 | ------- |
-| [0647-palindromic-substrings](https://github.com/sandeepklr12345-gif/Daily_Leetcode/tree/master/0647-palindromic-substrings) |
+| [0647-palindromic-substrings](./Blind_75/palindromic-substrings) |
 ## Linked List
 |  |
 | ------- |
-| [0019-remove-nth-node-from-end-of-list](https://github.com/sandeepklr12345-gif/Daily_Leetcode/tree/master/0019-remove-nth-node-from-end-of-list) |
-| [0141-linked-list-cycle](https://github.com/sandeepklr12345-gif/Daily_Leetcode/tree/master/0141-linked-list-cycle) |
+| [0019-remove-nth-node-from-end-of-list](./Blind_75/remove-nth-node-from-end-of-list) |
+| [0141-linked-list-cycle](./Blind_75/linked-list-cycle) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
-| [0141-linked-list-cycle](https://github.com/sandeepklr12345-gif/Daily_Leetcode/tree/master/0141-linked-list-cycle) |
+| [0141-linked-list-cycle](./Blind_75/linked-list-cycle) |
 <!---LeetCode Topics End-->
