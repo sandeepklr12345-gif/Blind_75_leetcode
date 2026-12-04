@@ -103,6 +103,7 @@ Each entry links to the original LeetCode problem and my submitted code. To prac
 ## Two Pointers
 |  |
 | ------- |
+| [0019-remove-nth-node-from-end-of-list](https://github.com/sandeepklr12345-gif/Daily_Leetcode/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0141-linked-list-cycle](https://github.com/sandeepklr12345-gif/Daily_Leetcode/tree/master/0141-linked-list-cycle) |
 | [0647-palindromic-substrings](https://github.com/sandeepklr12345-gif/Daily_Leetcode/tree/master/0647-palindromic-substrings) |
 | [3884-first-matching-character-from-both-ends](https://github.com/sandeepklr12345-gif/Daily_Leetcode/tree/master/3884-first-matching-character-from-both-ends) |
@@ -135,6 +136,7 @@ Each entry links to the original LeetCode problem and my submitted code. To prac
 ## Linked List
 |  |
 | ------- |
+| [0019-remove-nth-node-from-end-of-list](https://github.com/sandeepklr12345-gif/Daily_Leetcode/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0141-linked-list-cycle](https://github.com/sandeepklr12345-gif/Daily_Leetcode/tree/master/0141-linked-list-cycle) |
 ## Floyd's Cycle Finding Algorithm
 |  |
