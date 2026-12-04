@@ -103,6 +103,7 @@ Each entry links to the original LeetCode problem and my submitted code. To prac
 ## Two Pointers
 |  |
 | ------- |
+| [0141-linked-list-cycle](https://github.com/sandeepklr12345-gif/Daily_Leetcode/tree/master/0141-linked-list-cycle) |
 | [0647-palindromic-substrings](https://github.com/sandeepklr12345-gif/Daily_Leetcode/tree/master/0647-palindromic-substrings) |
 | [3884-first-matching-character-from-both-ends](https://github.com/sandeepklr12345-gif/Daily_Leetcode/tree/master/3884-first-matching-character-from-both-ends) |
 ## String
@@ -114,6 +115,7 @@ Each entry links to the original LeetCode problem and my submitted code. To prac
 |  |
 | ------- |
 | [0133-clone-graph](https://github.com/sandeepklr12345-gif/Daily_Leetcode/tree/master/0133-clone-graph) |
+| [0141-linked-list-cycle](https://github.com/sandeepklr12345-gif/Daily_Leetcode/tree/master/0141-linked-list-cycle) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -130,4 +132,12 @@ Each entry links to the original LeetCode problem and my submitted code. To prac
 |  |
 | ------- |
 | [0647-palindromic-substrings](https://github.com/sandeepklr12345-gif/Daily_Leetcode/tree/master/0647-palindromic-substrings) |
+## Linked List
+|  |
+| ------- |
+| [0141-linked-list-cycle](https://github.com/sandeepklr12345-gif/Daily_Leetcode/tree/master/0141-linked-list-cycle) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0141-linked-list-cycle](https://github.com/sandeepklr12345-gif/Daily_Leetcode/tree/master/0141-linked-list-cycle) |
 <!---LeetCode Topics End-->
