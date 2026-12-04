@@ -103,10 +103,12 @@ Each entry links to the original LeetCode problem and my submitted code. To prac
 ## Two Pointers
 |  |
 | ------- |
+| [0647-palindromic-substrings](https://github.com/sandeepklr12345-gif/Daily_Leetcode/tree/master/0647-palindromic-substrings) |
 | [3884-first-matching-character-from-both-ends](https://github.com/sandeepklr12345-gif/Daily_Leetcode/tree/master/3884-first-matching-character-from-both-ends) |
 ## String
 |  |
 | ------- |
+| [0647-palindromic-substrings](https://github.com/sandeepklr12345-gif/Daily_Leetcode/tree/master/0647-palindromic-substrings) |
 | [3884-first-matching-character-from-both-ends](https://github.com/sandeepklr12345-gif/Daily_Leetcode/tree/master/3884-first-matching-character-from-both-ends) |
 ## Hash Table
 |  |
@@ -124,4 +126,8 @@ Each entry links to the original LeetCode problem and my submitted code. To prac
 |  |
 | ------- |
 | [0133-clone-graph](https://github.com/sandeepklr12345-gif/Daily_Leetcode/tree/master/0133-clone-graph) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0647-palindromic-substrings](https://github.com/sandeepklr12345-gif/Daily_Leetcode/tree/master/0647-palindromic-substrings) |
 <!---LeetCode Topics End-->
