@@ -108,4 +108,20 @@ Each entry links to the original LeetCode problem and my submitted code. To prac
 |  |
 | ------- |
 | [3884-first-matching-character-from-both-ends](https://github.com/sandeepklr12345-gif/Daily_Leetcode/tree/master/3884-first-matching-character-from-both-ends) |
+## Hash Table
+|  |
+| ------- |
+| [0133-clone-graph](https://github.com/sandeepklr12345-gif/Daily_Leetcode/tree/master/0133-clone-graph) |
+## Depth-First Search
+|  |
+| ------- |
+| [0133-clone-graph](https://github.com/sandeepklr12345-gif/Daily_Leetcode/tree/master/0133-clone-graph) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0133-clone-graph](https://github.com/sandeepklr12345-gif/Daily_Leetcode/tree/master/0133-clone-graph) |
+## Graph Theory
+|  |
+| ------- |
+| [0133-clone-graph](https://github.com/sandeepklr12345-gif/Daily_Leetcode/tree/master/0133-clone-graph) |
 <!---LeetCode Topics End-->
