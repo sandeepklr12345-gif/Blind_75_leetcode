@@ -1,12 +1,12 @@
 # Blind 75 LeetCode Solutions
 
-My accepted Python submissions for the Blind 75 interview practice list. **38 of 75 problems** are collected in the [Blind_75 folder](./Blind_75/).
+My accepted Python submissions for the Blind 75 interview practice list. **40 of 75 problems** are collected in the [Blind_75 folder](./Blind_75/).
 
 Each entry links to the original LeetCode problem and my submitted code. To practice, open a problem and try it first. To review, open the Python file next to it. The files use LeetCode’s submission format, including its provided node definitions for linked lists and trees.
 
 ## Browse by topic
 
-[Arrays and hashing](#arrays-and-hashing) · [Two pointers](#two-pointers) · [Sliding window](#sliding-window) · [Stack](#stack) · [Binary search](#binary-search) · [Linked lists](#linked-lists) · [Trees and graphs](#trees-and-graphs) · [Dynamic programming](#dynamic-programming) · [Greedy algorithms](#greedy-algorithms) · [Intervals](#intervals) · [Bit manipulation](#bit-manipulation)
+[Arrays and hashing](#arrays-and-hashing) · [Two pointers](#two-pointers) · [Sliding window](#sliding-window) · [Stack](#stack) · [Binary search](#binary-search) · [Linked lists](#linked-lists) · [Trees and graphs](#trees-and-graphs) · [Dynamic programming](#dynamic-programming) · [Greedy algorithms](#greedy-algorithms) · [Intervals](#intervals) · [Bit manipulation](#bit-manipulation) · [Backtracking](#backtracking) · [Matrices](#matrices)
 
 ### Arrays and hashing
 
@@ -100,6 +100,18 @@ Each entry links to the original LeetCode problem and my submitted code. To prac
 | 268 | [Missing Number](https://leetcode.com/problems/missing-number/) | [Python](./Blind_75/missing-number/solution.py) |
 | 338 | [Counting Bits](https://leetcode.com/problems/counting-bits/) | [Python](./Blind_75/counting-bits/solution.py) |
 | 371 | [Sum of Two Integers](https://leetcode.com/problems/sum-of-two-integers/) | [Python](./Blind_75/sum-of-two-integers/solution.py) |
+
+### Backtracking
+
+| # | LeetCode problem | My submission |
+| ---: | --- | --- |
+| 39 | [Combination Sum](https://leetcode.com/problems/combination-sum/) | [Python](./Blind_75/combination-sum/solution.py) |
+
+### Matrices
+
+| # | LeetCode problem | My submission |
+| ---: | --- | --- |
+| 48 | [Rotate Image](https://leetcode.com/problems/rotate-image/) | [Python](./Blind_75/rotate-image/solution.py) |
 
 [My LeetCode profile](https://leetcode.com/u/Sandeep_011/) · [LeetHub v2](https://github.com/arunbhardwaj/LeetHub-2.0)
 
