@@ -1,12 +1,12 @@
 # Blind 75 LeetCode Solutions
 
-My accepted Python submissions for the Blind 75 interview practice list. **40 of 75 problems** are collected in the [Blind_75 folder](./Blind_75/).
+My accepted Python submissions for the Blind 75 interview practice list. **43 of 75 problems** are collected in the [Blind_75 folder](./Blind_75/).
 
 Each entry links to the original LeetCode problem and my submitted code. To practice, open a problem and try it first. To review, open the Python file next to it. The files use LeetCode’s submission format, including its provided node definitions for linked lists and trees.
 
 ## Browse by topic
 
-[Arrays and hashing](#arrays-and-hashing) · [Two pointers](#two-pointers) · [Sliding window](#sliding-window) · [Stack](#stack) · [Binary search](#binary-search) · [Linked lists](#linked-lists) · [Trees and graphs](#trees-and-graphs) · [Dynamic programming](#dynamic-programming) · [Greedy algorithms](#greedy-algorithms) · [Intervals](#intervals) · [Bit manipulation](#bit-manipulation) · [Backtracking](#backtracking) · [Matrices](#matrices)
+[Arrays and hashing](#arrays-and-hashing) · [Two pointers](#two-pointers) · [Sliding window](#sliding-window) · [Stack](#stack) · [Binary search](#binary-search) · [Linked lists](#linked-lists) · [Trees and graphs](#trees-and-graphs) · [Dynamic programming](#dynamic-programming) · [Greedy algorithms](#greedy-algorithms) · [Intervals](#intervals) · [Bit manipulation](#bit-manipulation) · [Backtracking](#backtracking) · [Matrices](#matrices) · [Heaps](#heaps)
 
 ### Arrays and hashing
 
@@ -61,9 +61,11 @@ Each entry links to the original LeetCode problem and my submitted code. To prac
 
 | # | LeetCode problem | My submission |
 | ---: | --- | --- |
+| 297 | [Serialize and Deserialize Binary Tree](https://leetcode.com/problems/serialize-and-deserialize-binary-tree/) | [Python](./Blind_75/serialize-and-deserialize-binary-tree/solution.py) |
 | 104 | [Maximum Depth of Binary Tree](https://leetcode.com/problems/maximum-depth-of-binary-tree/) | [Python](./Blind_75/maximum-depth-of-binary-tree/solution.py) |
 | 133 | [Clone Graph](https://leetcode.com/problems/clone-graph/) | [Python](./Blind_75/clone-graph/solution.py) |
 | 200 | [Number of Islands](https://leetcode.com/problems/number-of-islands/) | [Python](./Blind_75/number-of-islands/solution.py) |
+| 417 | [Pacific Atlantic Water Flow](https://leetcode.com/problems/pacific-atlantic-water-flow/) | [Python](./Blind_75/pacific-atlantic-water-flow/solution.py) |
 
 ### Dynamic programming
 
@@ -78,6 +80,12 @@ Each entry links to the original LeetCode problem and my submitted code. To prac
 | 322 | [Coin Change](https://leetcode.com/problems/coin-change/) | [Python](./Blind_75/coin-change/solution.py) |
 | 647 | [Palindromic Substrings](https://leetcode.com/problems/palindromic-substrings/) | [Python](./Blind_75/palindromic-substrings/solution.py) |
 | 1143 | [Longest Common Subsequence](https://leetcode.com/problems/longest-common-subsequence/) | [Python](./Blind_75/longest-common-subsequence/solution.py) |
+
+### Heaps
+
+| # | LeetCode problem | My submission |
+| ---: | --- | --- |
+| 295 | [Find Median from Data Stream](https://leetcode.com/problems/find-median-from-data-stream/) | [Python](./Blind_75/find-median-from-data-stream/solution.py) |
 
 ### Greedy algorithms
 
@@ -138,14 +146,22 @@ Each entry links to the original LeetCode problem and my submitted code. To prac
 |  |
 | ------- |
 | [0133-clone-graph](./Blind_75/clone-graph) |
+| [0297-serialize-and-deserialize-binary-tree](./Blind_75/serialize-and-deserialize-binary-tree) |
+| [0417-pacific-atlantic-water-flow](./Blind_75/pacific-atlantic-water-flow) |
+
 ## Breadth-First Search
 |  |
 | ------- |
 | [0133-clone-graph](./Blind_75/clone-graph) |
+| [0297-serialize-and-deserialize-binary-tree](./Blind_75/serialize-and-deserialize-binary-tree) |
+| [0417-pacific-atlantic-water-flow](./Blind_75/pacific-atlantic-water-flow) |
+
 ## Graph Theory
 |  |
 | ------- |
 | [0133-clone-graph](./Blind_75/clone-graph) |
+| [0417-pacific-atlantic-water-flow](./Blind_75/pacific-atlantic-water-flow) |
+
 ## Dynamic Programming
 |  |
 | ------- |
@@ -159,4 +175,12 @@ Each entry links to the original LeetCode problem and my submitted code. To prac
 |  |
 | ------- |
 | [0141-linked-list-cycle](./Blind_75/linked-list-cycle) |
+## Tree
+|  |
+| ------- |
+| [0297-serialize-and-deserialize-binary-tree](./Blind_75/serialize-and-deserialize-binary-tree) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [0295-find-median-from-data-stream](./Blind_75/find-median-from-data-stream) |
 <!---LeetCode Topics End-->
