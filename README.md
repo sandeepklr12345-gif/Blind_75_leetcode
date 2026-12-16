@@ -1,6 +1,6 @@
 # Blind 75 LeetCode Solutions
 
-My accepted Python submissions for the Blind 75 interview practice list. **43 of 75 problems** are collected in the [Blind_75 folder](./Blind_75/).
+My accepted Python submissions for the Blind 75 interview practice list. **48 of 75 problems** are collected in the [Blind_75 folder](./Blind_75/).
 
 Each entry links to the original LeetCode problem and my submitted code. To practice, open a problem and try it first. To review, open the Python file next to it. The files use LeetCode’s submission format, including its provided node definitions for linked lists and trees.
 
@@ -34,6 +34,7 @@ Each entry links to the original LeetCode problem and my submitted code. To prac
 | ---: | --- | --- |
 | 3 | [Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters/) | [Python](./Blind_75/longest-substring-without-repeating-characters/solution.py) |
 | 121 | [Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/) | [Python](./Blind_75/best-time-to-buy-and-sell-stock/solution.py) |
+| 424 | [Longest Repeating Character Replacement](https://leetcode.com/problems/longest-repeating-character-replacement/) | [Python](./Blind_75/longest-repeating-character-replacement/solution.py) |
 
 ### Stack
 
@@ -63,6 +64,9 @@ Each entry links to the original LeetCode problem and my submitted code. To prac
 | ---: | --- | --- |
 | 297 | [Serialize and Deserialize Binary Tree](https://leetcode.com/problems/serialize-and-deserialize-binary-tree/) | [Python](./Blind_75/serialize-and-deserialize-binary-tree/solution.py) |
 | 104 | [Maximum Depth of Binary Tree](https://leetcode.com/problems/maximum-depth-of-binary-tree/) | [Python](./Blind_75/maximum-depth-of-binary-tree/solution.py) |
+| 100 | [Same Tree](https://leetcode.com/problems/same-tree/) | [Python](./Blind_75/same-tree/solution.py) |
+| 124 | [Binary Tree Maximum Path Sum](https://leetcode.com/problems/binary-tree-maximum-path-sum/) | [Python](./Blind_75/binary-tree-maximum-path-sum/solution.py) |
+| 230 | [Kth Smallest Element in a BST](https://leetcode.com/problems/kth-smallest-element-in-a-bst/) | [Python](./Blind_75/kth-smallest-element-in-a-bst/solution.py) |
 | 133 | [Clone Graph](https://leetcode.com/problems/clone-graph/) | [Python](./Blind_75/clone-graph/solution.py) |
 | 200 | [Number of Islands](https://leetcode.com/problems/number-of-islands/) | [Python](./Blind_75/number-of-islands/solution.py) |
 | 417 | [Pacific Atlantic Water Flow](https://leetcode.com/problems/pacific-atlantic-water-flow/) | [Python](./Blind_75/pacific-atlantic-water-flow/solution.py) |
@@ -97,6 +101,7 @@ Each entry links to the original LeetCode problem and my submitted code. To prac
 
 | # | LeetCode problem | My submission |
 | ---: | --- | --- |
+| 435 | [Non-overlapping Intervals](https://leetcode.com/problems/non-overlapping-intervals/) | [Python](./Blind_75/non-overlapping-intervals/solution.py) |
 | 56 | [Merge Intervals](https://leetcode.com/problems/merge-intervals/) | [Python](./Blind_75/merge-intervals/solution.py) |
 
 ### Bit manipulation
@@ -148,6 +153,9 @@ Each entry links to the original LeetCode problem and my submitted code. To prac
 | [0133-clone-graph](./Blind_75/clone-graph) |
 | [0297-serialize-and-deserialize-binary-tree](./Blind_75/serialize-and-deserialize-binary-tree) |
 | [0417-pacific-atlantic-water-flow](./Blind_75/pacific-atlantic-water-flow) |
+| [0100-same-tree](./Blind_75/same-tree) |
+| [0124-binary-tree-maximum-path-sum](./Blind_75/binary-tree-maximum-path-sum) |
+| [0230-kth-smallest-element-in-a-bst](./Blind_75/kth-smallest-element-in-a-bst) |
 
 ## Breadth-First Search
 |  |
@@ -179,8 +187,20 @@ Each entry links to the original LeetCode problem and my submitted code. To prac
 |  |
 | ------- |
 | [0297-serialize-and-deserialize-binary-tree](./Blind_75/serialize-and-deserialize-binary-tree) |
+| [0100-same-tree](./Blind_75/same-tree) |
+| [0124-binary-tree-maximum-path-sum](./Blind_75/binary-tree-maximum-path-sum) |
+| [0230-kth-smallest-element-in-a-bst](./Blind_75/kth-smallest-element-in-a-bst) |
+
 ## Heap (Priority Queue)
 |  |
 | ------- |
 | [0295-find-median-from-data-stream](./Blind_75/find-median-from-data-stream) |
+## Sliding Window
+|  |
+| ------- |
+| [0424-longest-repeating-character-replacement](./Blind_75/longest-repeating-character-replacement) |
+## Intervals
+|  |
+| ------- |
+| [0435-non-overlapping-intervals](./Blind_75/non-overlapping-intervals) |
 <!---LeetCode Topics End-->
