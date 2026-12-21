@@ -1,13 +1,18 @@
 class Solution:
     def subArrayRanges(self, nums: list[int]) -> int:
         ans = 0
-        for i in range(len(nums)):
-            cur_max = nums[i]
-            cur_min = nums[i]
-            for j in range(i + 1, len(nums)):
-                if nums[j] < cur_min:
-                    cur_min = nums[j]
-                elif nums[j] > cur_max:
-                    cur_max = nums[j]
-                ans += cur_max - cur_min
+        stack = []
+        for right in range(len(nums) + 1):
+            while stack and (right == len(nums) or nums[stack[-1]] >= nums[right]):
+                mid = stack.pop()
+                left = stack[-1] if stack else -1
+                ans -= nums[mid] * (mid - left) * (right - mid)
+            stack.append(right)
+        stack = []
+        for right in range(len(nums) + 1):
+            while stack and (right == len(nums) or nums[stack[-1]] <= nums[right]):
+                mid = stack.pop()
+                left = stack[-1] if stack else - 1
+                ans += nums[mid] * (mid - left) * (right - mid)
+            stack.append(right)
         return ans
