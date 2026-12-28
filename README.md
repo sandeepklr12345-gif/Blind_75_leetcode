@@ -4,6 +4,8 @@ My accepted Python submissions for the Blind 75 interview practice list. **48 of
 
 Each entry links to the original LeetCode problem and my submitted code. To practice, open a problem and try it first. To review, open the Python file next to it. The files use LeetCode’s submission format, including its provided node definitions for linked lists and trees.
 
+<img src="https://raw.githubusercontent.com/sandeepklr12345-gif/sandeepklr12345-gif/58e17ee3f0b63732ab9feb02069dbad16c84ff58/metro/routes/network.svg" width="100%" alt="" />
+
 ## Browse by topic
 
 [Arrays and hashing](#arrays-and-hashing) · [Two pointers](#two-pointers) · [Sliding window](#sliding-window) · [Stack](#stack) · [Binary search](#binary-search) · [Linked lists](#linked-lists) · [Trees and graphs](#trees-and-graphs) · [Dynamic programming](#dynamic-programming) · [Greedy algorithms](#greedy-algorithms) · [Intervals](#intervals) · [Bit manipulation](#bit-manipulation) · [Backtracking](#backtracking) · [Matrices](#matrices) · [Heaps](#heaps)
